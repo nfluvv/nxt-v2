@@ -1,12 +1,11 @@
 "use client"
 
 import { Home, User } from "lucide-react"
-import { usePathname } from "@/shared/i18n/navigation"
 import { siteConfig } from "@/shared/client/config/site"
 import { cn } from "@/shared/client/lib/utils"
 import { useTranslations } from "next-intl"
 import { haptic } from "@/shared/client/lib/haptic"
-import Link from "next/link"
+import { Link, usePathname } from "@/shared/i18n/navigation"
 
 export function BottomNavItems({ isAuthed }: { isAuthed: boolean }) {
   const pathname = usePathname()
