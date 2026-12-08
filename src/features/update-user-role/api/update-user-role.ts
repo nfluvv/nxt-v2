@@ -1,20 +1,17 @@
 "use server"
 
 import { revalidatePath } from "next/cache"
-
-import { auth } from "@/auth"
 import { prisma } from "@/shared/server/db/prisma"
 import { USER_ROLES, type UserRole } from "@/entities/user"
-
-type UpdateUserRoleResult =
-  { success: true } | { success: false; error: string }
+import { requireAdmin } from "@/entities/user/server"
+import type { UpdateUserRoleResult } from "../model/types"
 
 export const updateUserRole = async (
   userId: string,
   role: UserRole
 ): Promise<UpdateUserRoleResult> => {
-  const session = await auth()
-  if (session?.user.role !== "ADMIN") {
+  const admin = await requireAdmin()
+  if (!admin) {
     return { success: false, error: "Insufficient permissions" }
   }
 
@@ -22,7 +19,7 @@ export const updateUserRole = async (
     return { success: false, error: "Invalid role" }
   }
 
-  if (session.user.id === userId) {
+  if (admin.id === userId) {
     return { success: false, error: "You cannot change your own role" }
   }
 
@@ -44,7 +41,7 @@ export const updateUserRole = async (
       data: {
         targetId: userId,
         targetUsername: target.username ?? target.telegramId,
-        changedById: session.user.id,
+        changedById: admin.id,
         fromRole: target.role,
         toRole: role,
       },

@@ -1,0 +1,1 @@
+export type UpdateUserRoleResult = { success: true } | { success: false; error: string }

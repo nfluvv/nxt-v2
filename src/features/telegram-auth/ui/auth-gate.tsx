@@ -5,11 +5,10 @@ import { useTranslations } from "next-intl"
 import { Container, Loader } from "@/shared/client/ui"
 
 export function AuthGate() {
-  const t = useTranslations("auth")
   const [timedOut, setTimedOut] = useState(false)
 
   useEffect(() => {
-    const id = setTimeout(() => setTimedOut(true), 32000)
+    const id = setTimeout(() => setTimedOut(true), 24000)
     return () => clearTimeout(id)
   }, [])
 
