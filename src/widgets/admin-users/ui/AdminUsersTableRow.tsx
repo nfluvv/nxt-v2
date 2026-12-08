@@ -37,12 +37,11 @@ export function AdminUsersTableRow({
           </Avatar>
 
           {user.username ? (
-            <Link
-              href={`/u/${user.username}`}
+            <p
               className="font-medium hover:underline"
             >
               {user.name ?? user.username}
-            </Link>
+            </p>
           ) : (
             <span className="font-medium">{user.name ?? "—"}</span>
           )}
