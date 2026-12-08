@@ -5,10 +5,7 @@ import { Link, usePathname } from "@/shared/i18n/navigation"
 import { siteConfig } from "@/shared/client/config/site"
 import { cn } from "@/shared/client/lib/utils"
 import { useTranslations } from "next-intl"
-
-function haptic() {
-  window.Telegram?.WebApp?.HapticFeedback?.selectionChanged()
-}
+import { haptic } from "@/shared/client/lib/haptic"
 
 export function BottomNavItems({ isAuthed }: { isAuthed: boolean }) {
   const pathname = usePathname()
@@ -16,7 +13,6 @@ export function BottomNavItems({ isAuthed }: { isAuthed: boolean }) {
 
   const items = [
     { href: siteConfig.routes.home, label: t("home"), icon: Home },
-    // { href: "/admin", label: t("settings"), icon: Settings },
     { href: "/profile", label: t("profile"), icon: User },
   ] as const
 
@@ -58,7 +54,7 @@ export function BottomNavItems({ isAuthed }: { isAuthed: boolean }) {
           <li key={href} className="min-w-0">
             <Link
               href={href}
-              onClick={haptic}
+              onClick={() => haptic.selection()}
               aria-current={active ? "page" : undefined}
               className={cn(
                 "group relative flex h-full touch-manipulation flex-col items-center gap-0.5 pt-2 select-none [-webkit-tap-highlight-color:transparent]",
