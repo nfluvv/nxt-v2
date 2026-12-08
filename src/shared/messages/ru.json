@@ -45,9 +45,46 @@
     "title": "Выберите язык"
   },
 
-  "dashboard": {
-    "title": "Дашборд",
-    "decription": "Добро пожаловать в ваш дашборд!"
+  "landing": {
+    "subtitle": "Next.js 16, авторизация через Telegram, оплата Stars и админка. Клонируй и запускай.",
+    "ctaGithub": "Открыть на GitHub",
+    "ctaTry": "Попробовать",
+    "featuresTitle": "Что внутри",
+    "features": {
+      "auth": {
+        "title": "Вход через Telegram",
+        "description": "Криптографическая проверка initData. Без паролей, почты и регистрации."
+      },
+      "stars": {
+        "title": "Telegram Stars",
+        "description": "Встроенные платежи. Выплаты на TON-кошелёк через Fragment."
+      },
+      "fsd": {
+        "title": "Feature-Sliced Design",
+        "description": "Понятные слои, код остаётся чистым по мере роста."
+      },
+      "theme": {
+        "title": "Тема Telegram",
+        "description": "Интерфейс подхватывает цвета клиента."
+      },
+      "haptic": {
+        "title": "Haptic",
+        "description": "Нативный тактильный отклик."
+      },
+      "admin": {
+        "title": "Админка",
+        "description": "Роли и управление прямо в Telegram."
+      },
+      "rateLimit": {
+        "title": "Rate limit",
+        "description": "На PostgreSQL, без Redis."
+      }
+    },
+    "stackTitle": "Стек",
+    "startTitle": "Быстрый старт",
+    "finalTitle": "Понравился шаблон?",
+    "finalDescription": "Поставь звезду на GitHub, это помогает проекту.",
+    "finalCta": "Star on GitHub"
   },
 
   "forbidden": {

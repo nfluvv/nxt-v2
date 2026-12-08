@@ -45,9 +45,46 @@
     "title": "Choose Language"
   },
 
-  "dashboard": {
-    "title": "Dashboard",
-    "decription": "Welcome to your dashboard!"
+  "landing": {
+    "subtitle": "Next.js 16, Telegram auth, Stars payments and an admin panel. Clone it and ship.",
+    "ctaGithub": "View on GitHub",
+    "ctaTry": "Try it",
+    "featuresTitle": "What's inside",
+    "features": {
+      "auth": {
+        "title": "Telegram login",
+        "description": "Cryptographic initData validation. No passwords, no email, no sign-up."
+      },
+      "stars": {
+        "title": "Telegram Stars",
+        "description": "Built-in payments. Payouts go to your TON wallet via Fragment."
+      },
+      "fsd": {
+        "title": "Feature-Sliced Design",
+        "description": "Clear layers keep the code clean as the app grows."
+      },
+      "theme": {
+        "title": "Telegram theme",
+        "description": "The UI follows the colors of the client."
+      },
+      "haptic": {
+        "title": "Haptic feedback",
+        "description": "Native touch feedback on every tap."
+      },
+      "admin": {
+        "title": "Admin panel",
+        "description": "Roles and management right inside Telegram."
+      },
+      "rateLimit": {
+        "title": "Rate limiting",
+        "description": "Built on PostgreSQL, no Redis needed."
+      }
+    },
+    "stackTitle": "Stack",
+    "startTitle": "Quick start",
+    "finalTitle": "Like the template?",
+    "finalDescription": "Give it a star on GitHub, it helps the project.",
+    "finalCta": "Star on GitHub"
   },
 
   "roleSelect": {

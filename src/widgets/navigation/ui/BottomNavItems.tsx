@@ -1,7 +1,6 @@
 "use client"
 
 import { Home, User } from "lucide-react"
-import { siteConfig } from "@/shared/client/config/site"
 import { cn } from "@/shared/client/lib/utils"
 import { useTranslations } from "next-intl"
 import { haptic } from "@/shared/client/lib/haptic"
@@ -12,18 +11,18 @@ export function BottomNavItems({ isAuthed }: { isAuthed: boolean }) {
   const t = useTranslations("navigation")
 
   const items = [
-    { href: siteConfig.routes.home, label: t("home"), icon: Home },
+    { href: "/", label: t("home"), icon: Home },
     { href: "/profile", label: t("profile"), icon: User },
   ] as const
 
   const visible = isAuthed
     ? items
-    : items.filter((i) => i.href === siteConfig.routes.home)
+    : items.filter((i) => i.href === "/")
 
   if (visible.length < 2) return null
 
   const isActive = (href: string) =>
-    href === siteConfig.routes.home
+    href === "/"
       ? pathname === href
       : pathname === href || pathname.startsWith(`${href}/`)
 

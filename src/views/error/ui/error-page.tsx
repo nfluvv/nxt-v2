@@ -4,7 +4,6 @@ import { useEffect } from "react"
 import Link from "next/link"
 import { useTranslations } from "next-intl"
 
-import { siteConfig } from "@/shared/client/config/site"
 import { Button } from "@/shared/client/ui"
 
 type ErrorPageProps = {
@@ -34,7 +33,7 @@ export function ErrorPage({ error, reset }: ErrorPageProps) {
       <div className="flex gap-2">
         <Button onClick={reset}>{t("retry")}</Button>
 
-        <Link href={siteConfig.routes.home}>{t("home")}</Link>
+        <Link href="/">{t("home")}</Link>
       </div>
     </div>
   )
