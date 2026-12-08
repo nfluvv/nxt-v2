@@ -68,22 +68,23 @@ async function Hero() {
         </p>
       </div>
 
-      <div className="flex gap-2">
+      <div className="flex flex-col gap-3">
         <a
           href={REPO}
           target="_blank"
           rel="noreferrer"
-          className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-primary px-4 py-3.5 font-semibold text-primary-foreground transition-transform active:scale-[0.98]"
+          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-primary px-4 py-3.5 font-semibold text-primary-foreground transition-transform active:scale-[0.98] sm:flex-1"
         >
-          <GitHubIcon className="size-5" />
+          <GitHubIcon className="size-5 shrink-0" />
           {t("ctaGithub")}
         </a>
+
         <Link
           href="/profile"
-          className="flex items-center justify-center gap-1.5 rounded-2xl border border-border px-5 py-3.5 font-semibold transition-transform active:scale-[0.98]"
+          className="flex w-full items-center justify-center gap-1.5 rounded-2xl border border-border px-5 py-3.5 font-semibold transition-transform active:scale-[0.98] sm:w-auto"
         >
           {t("ctaTry")}
-          <ArrowRight className="size-4" />
+          <ArrowRight className="size-4 shrink-0" />
         </Link>
       </div>
 
