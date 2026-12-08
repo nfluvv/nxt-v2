@@ -23,8 +23,12 @@ export function AppProviders({ children }: PropsWithChildren) {
           <Toaster
             position="top-center"
             toastOptions={{
-              className: "toast",
               duration: 3000,
+              style: {
+                background: "var(--card)",
+                color: "var(--card-foreground)",
+                border: "1px solid var(--border)",
+              },
             }}
           />
         </QueryProvider>

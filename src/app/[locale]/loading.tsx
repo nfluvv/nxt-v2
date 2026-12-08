@@ -7,7 +7,7 @@ export default function Loading() {
       aria-live="polite"
       className="flex flex-col gap-4 p-4"
     >
-      <span className="sr-only">Загрузка…</span>
+      <span className="sr-only">Loading…</span>
 
       <Skeleton className="h-36 w-full" />
 
