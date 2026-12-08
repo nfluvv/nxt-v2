@@ -3,6 +3,7 @@ export { SettingsRow } from "./settings-row"
 export { Container } from "./сontainer"
 export { SettingsGroup } from "./settings-group"
 export { Loader } from "./loader"
+export { Skeleton } from './skeleton'
 export * from "./icons"
 export * from "./shadcn/button"
 export * from "./shadcn/input"

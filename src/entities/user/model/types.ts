@@ -10,3 +10,8 @@ export type User = {
   role: "USER" | "ADMIN"
   accounts: { provider: string }[]
 }
+
+export type GetAllUsersParams = {
+  query?: string
+  page?: number
+}

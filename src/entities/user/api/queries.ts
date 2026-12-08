@@ -3,6 +3,7 @@ import "server-only"
 import { cache } from "react"
 import { prisma } from "@/shared/server/db/prisma"
 import { auth } from "@/auth"
+import type { GetAllUsersParams } from "../model/types"
 
 const PAGE_SIZE = 20
 
@@ -23,11 +24,6 @@ export const getCurrentUser = cache(async () => {
     },
   })
 })
-
-type GetAllUsersParams = {
-  query?: string
-  page?: number
-}
 
 export const getAllUsers = async ({
   query = "",
