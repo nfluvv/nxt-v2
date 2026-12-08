@@ -9,7 +9,7 @@ export function AuthGate() {
   const [timedOut, setTimedOut] = useState(false)
 
   useEffect(() => {
-    const id = setTimeout(() => setTimedOut(true), 8000)
+    const id = setTimeout(() => setTimedOut(true), 32000)
     return () => clearTimeout(id)
   }, [])
 
@@ -17,9 +17,11 @@ export function AuthGate() {
     <div className="flex min-h-svh flex-col items-center justify-center gap-3 px-6 text-center">
       {timedOut ? (
         <>
-          <p className="text-base font-medium">{t("openInTelegramTitle")}</p>
-          <p className="text-sm text-muted-foreground">
-            {t("openInTelegramDescription")}
+          <h1 className="text-xl font-bold">
+            This app is only available in Telegram 💎
+          </h1>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Please open this app via official bot link.
           </p>
         </>
       ) : (
